@@ -45,6 +45,17 @@ Contributors log in with credentials provided by the admin. Users are registered
 |---|---|---|
 | v1.0 | 2026-05-19 | Initial debug release |
 | v1.1 | 2026-10-29 | New server (datacollection.platform.vaani-artpark.in, HTTPS); vendor-scoped logins; change password; offline login lockout; recordings encrypted on device; backup disabled; Vaani app icon. Installs over v1.0 keeping data; log in online once after updating. |
+| v1.2 | 2026-12-11 | ## Vaani Data Collection v1.2
+
+Download **`VaaniDataCollection.apk`** below. Installs over v1.1 and keeps unsynced recordings.
+
+### What's new
+- **Speaker age 18 to 70**: speakers aged 18 and 19 can now be registered (was 20 to 70).
+- **Conversation (2 Speakers)**: record two registered speakers talking about the same image, up to 30 minutes. On the dashboard tap **Conversation (2 Speakers)**, pick Speaker One and Speaker Two, then record. Keep the screen on while recording.
+
+### Notes
+- Requires Android 7.0 or newer.
+- Syncing requires an online login; offline login still allows recording. |
 
 ## Source
 
